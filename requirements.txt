@@ -2,7 +2,7 @@
 coremltools>=8.3.0
 
 # PyTorch - pinned versions for compatibility with mobileclip tracing
-torch==2.3.1
+torch==2.8.0
 torchvision==0.18.1
 
 # Model loading and preprocessing
