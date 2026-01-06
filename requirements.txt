@@ -1,0 +1,12 @@
+# Core ML Tools - must be 8.3.0+ for proper ARM64 native library support
+coremltools>=8.3.0
+
+# PyTorch - pinned versions for compatibility with mobileclip tracing
+torch==2.3.1
+torchvision==0.18.1
+
+# Model loading and preprocessing
+huggingface_hub>=0.19.0
+transformers>=4.35.0
+Pillow>=10.0.0
+numpy>=1.24.0
